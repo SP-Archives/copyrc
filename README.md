@@ -1,5 +1,9 @@
 # **CopyRC**
 
+> **Retired.** CopyRC is retired and no longer maintained. Existing versions remain available for compatibility. For new projects, use a project-specific setup script with Node.js file system APIs.
+>
+> [npm package](https://www.npmjs.com/package/@sp-packages/copyrc) · Final release **v2.3.5**. The original documentation follows for reference.
+
 <p align="center"><i>A lightweight CLI tool to automate copying template files during project setup or runtime.</i></p>
 <p align="center">
   <a href="https://www.npmjs.com/package/@sp-packages/copyrc"><img src="https://img.shields.io/npm/v/@sp-packages/copyrc" alt="npm version"></a>
